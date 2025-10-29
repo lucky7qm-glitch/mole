@@ -1,0 +1,17 @@
+.grid {
+    width: 606px;
+    height: 606px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.square {
+    width: 200px;
+    height: 200px;
+    border: solid #000 1px;
+}
+
+/* background-size: cover - 칸 사이즈에 맞춰줌 / background-image: ul("./mole.png") "" 생략가능 */
+.mole {
+    background-image: url("./두더지.png");
+    background-size: cover;
+}
